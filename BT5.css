@@ -1,0 +1,43 @@
+body {
+    text-align: center;
+    background-color: #F4F4F4;
+}
+h1 {
+    font-weight: 300px;
+}
+table {
+    width: 100%;
+}
+table td, table th {
+    padding: 10px 20px;
+}
+table tbody tr {
+    background-color: white;
+}
+table tbody tr:nth-child(2n+1) {
+    background-color: #F4F4F4;
+}
+.head-table {
+    background-color: blue;
+    color: white;
+}
+
+.btn-view {
+    background-color: green;
+    border: none;
+    color: white;
+    padding: 8px;
+}
+
+.btn-update {
+    background-color: yellow;
+    border: none;
+    padding: 8px;
+}
+
+.btn-delete {
+    background-color: red;
+    border: none;
+    color: white;
+    padding: 8px;
+}

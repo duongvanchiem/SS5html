@@ -1,0 +1,39 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+h1 {
+    color: white;
+    background-color: #4CAF50;
+    padding: 30px;
+    text-align: center;
+}
+.header {
+    background-color: #D6B12A;
+    text-align: center;
+    padding: 16px;
+}
+.header a {
+    text-decoration: none;
+    color: white;
+    padding: 10px;
+}
+.header a:hover {
+    background-color: #ADD8E6;
+}
+.content div {
+    padding: 24px;
+}
+.content div p {
+    color: blueviolet;
+}
+.footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
